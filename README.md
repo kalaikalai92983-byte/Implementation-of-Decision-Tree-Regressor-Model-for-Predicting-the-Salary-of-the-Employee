@@ -20,8 +20,8 @@ To write a program to implement the Decision Tree Regressor Model for Predicting
 ## Program:
 ```
 Program to implement the Decision Tree Regressor Model for Predicting the Salary of the Employee.
-Developed by: PREMNATH D
-RegisterNumber:  21225230217
+Developed by: KALAIMARAN I
+RegisterNumber:  212225230120
 
 import pandas as pd
 import numpy as np
